@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AURA Fitness - Premium, high-tech, futuristic dark-theme gym. Shape your limitless identity with biomechanical realism, real-time vital tracking, and pro-tier athletic coaching.">
+  <title>AURA Fitness | Engineered for Limitless Performance</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700;800&family=Syncopate:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icon Package -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Main Application CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. PRELOADER SCREEN
+       ========================================================================== -->
+  <div id="preloader">
+    <div class="preloader-graphics">
+      <!-- Rotating Dumbbell Loader SVG -->
+      <svg class="preloader-dumbbell" viewBox="0 0 100 100" fill="none">
+        <path d="M20 50 H80" stroke="var(--neon-volt)" stroke-width="8" stroke-linecap="round"/>
+        <rect x="12" y="30" width="8" height="40" rx="3" fill="var(--neon-cyan)"/>
+        <rect x="4" y="35" width="8" height="30" rx="2" fill="var(--text-white)"/>
+        <rect x="80" y="30" width="8" height="40" rx="3" fill="var(--neon-cyan)"/>
+        <rect x="88" y="35" width="8" height="30" rx="2" fill="var(--text-white)"/>
+        <circle cx="50" cy="50" r="10" stroke="var(--neon-volt)" stroke-width="2" stroke-dasharray="4, 4"/>
+      </svg>
+      
+      <!-- Custom Treadmill Vector -->
+      <svg class="preloader-treadmill" viewBox="0 0 160 80" fill="none">
+        <path d="M10 65 H130 L145 35 H150" stroke="var(--text-white)" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="20" cy="65" r="6" fill="var(--neon-volt)"/>
+        <circle cx="120" cy="65" r="6" fill="var(--neon-volt)"/>
+        <path d="M35 65 L45 50 H65 L75 65" stroke="var(--neon-cyan)" stroke-width="2" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h1 class="syncopate glow-volt" style="font-size: 1.8rem; letter-spacing: 4px;">AURA FITNESS</h1>
+    <div class="preloader-progress-container">
+      <div class="preloader-progress-bar"></div>
+    </div>
+    <div class="preloader-status">IGNITING PERFORMANCE...</div>
+  </div>
+
+
+  <!-- ==========================================================================
+       2. STICKY HEADER & MOBILE NAV OVERLAY
+       ========================================================================== -->
+  <header>
+    <div class="navbar-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-accent">AURA</span>FITNESS
+      </a>
+      
+      <ul class="nav-menu-desktop">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#simulator" class="nav-link">Fitness Zone</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      
+      <div class="nav-controls">
+        <button id="audio-toggle" class="audio-control">
+          <i class="fa-solid fa-volume-xmark"></i> Sound Off
+        </button>
+        <button class="btn-primary join-now-trigger">Join Now</button>
+        
+        <button class="hamburger-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Panel -->
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#simulator" class="nav-link">Fitness Zone</a></li>
+      <li><a href="#programs" class="nav-link">Programs</a></li>
+      <li><a href="#pricing" class="nav-link">Pricing</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+      <li style="margin-top: 20px;">
+        <button class="btn-primary join-now-trigger" style="width: 200px;">Join Now</button>
+      </li>
+    </ul>
+  </div>
+
+
+  <!-- ==========================================================================
+       3. HERO SECTION
+       ========================================================================== -->
+  <section id="hero">
+    <div class="hero-left">
+      <div class="status-badge">
+        <span class="status-badge-dot"></span>
+        NOW OPEN IN METROPOLIS
+      </div>
+      <h1 class="hero-title">
+        Shape Your<br>
+        <span class="title-glow">Limitless Identity</span>
+      </h1>
+      <p class="hero-desc">
+        AURA Fitness is a premium biomechanical playground blending gaming aesthetic, digital telemetry, and high-performance skeletal tracking. Shift your potential. Experience unrivaled physical output.
+      </p>
+      
+      <div class="action-trigger-grid">
+        <a href="#pricing" class="btn-primary hero-booking-trigger">Get Started</a>
+        <a href="#simulator" class="btn-secondary">
+          <i class="fa-regular fa-calendar-days"></i> Book Session
+        </a>
+      </div>
+      
+      <div class="live-stats-row">
+        <div class="stat-item">
+          <div class="stat-val">15K<span>+</span></div>
+          <div class="stat-lbl">Active Members</div>
+        </div>
+        <div class="divider-line"></div>
+        <div class="stat-item">
+          <div class="stat-val">45<span>+</span></div>
+          <div class="stat-lbl">Elite Trainers</div>
+        </div>
+        <div class="divider-line"></div>
+        <div class="stat-item">
+          <div class="stat-val">99.4<span>%</span></div>
+          <div class="stat-lbl">Success Rate</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="hero-right">
+      <div class="hero-graphic-frame">
+        <!-- Dumbbell flexing blueprint graphic -->
+        <svg class="svg-hero-dumbbell" viewBox="0 0 200 200">
+          <defs>
+            <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="var(--neon-volt)" />
+              <stop offset="100%" stop-color="var(--neon-cyan)" />
+            </linearGradient>
+            <linearGradient id="dumbbellGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stop-color="#2a303c" />
+              <stop offset="50%" stop-color="var(--neon-cyan)" />
+              <stop offset="100%" stop-color="#2a303c" />
+            </linearGradient>
+          </defs>
+          <!-- Spinning dasharray rings -->
+          <circle cx="100" cy="100" r="85" stroke="var(--neon-volt)" stroke-width="0.75" stroke-dasharray="5, 10" class="spin-circle" fill="none" opacity="0.3"/>
+          <circle cx="100" cy="100" r="72" stroke="var(--neon-cyan)" stroke-width="1" stroke-dasharray="12, 6" class="spin-circle-counter" fill="none" opacity="0.4"/>
+          <circle cx="100" cy="100" r="60" stroke="#fff" stroke-width="0.5" stroke-dasharray="2, 8" fill="none" opacity="0.2"/>
+          
+          <!-- Flexing dumbbell bar blueprint -->
+          <g transform="translate(100, 100)">
+            <!-- Curved connecting wire/bar showing load tension -->
+            <path d="M -60 0 Q 0 -12 60 0" stroke="url(#glowGrad)" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <path d="M -60 0 Q 0 -12 60 0" stroke="#fff" stroke-width="1.5" stroke-dasharray="4, 4" fill="none" stroke-linecap="round"/>
+            
+            <!-- Plates Left -->
+            <g transform="translate(-60, 0)">
+              <rect x="-8" y="-30" width="8" height="60" rx="3" fill="url(#dumbbellGrad)"/>
+              <rect x="-18" y="-24" width="8" height="48" rx="2" fill="var(--neon-volt)"/>
+              <rect x="-24" y="-18" width="4" height="36" fill="var(--text-white)" opacity="0.5"/>
+              <line x1="-32" y1="0" x2="0" y2="0" stroke="var(--neon-cyan)" stroke-width="4"/>
+            </g>
+            <!-- Plates Right -->
+            <g transform="translate(60, 0)">
+              <rect x="0" y="-30" width="8" height="60" rx="3" fill="url(#dumbbellGrad)"/>
+              <rect x="10" y="-24" width="8" height="48" rx="2" fill="var(--neon-volt)"/>
+              <rect x="20" y="-18" width="4" height="36" fill="var(--text-white)" opacity="0.5"/>
+              <line x1="0" y1="0" x2="32" y2="0" stroke="var(--neon-cyan)" stroke-width="4"/>
+            </g>
+            
+            <!-- Heart Pulse overlaying center of dumbbell -->
+            <path d="M -15 0 L -8 0 L -4 -12 L 2 15 L 6 -6 L 10 0 L 15 0" stroke="var(--neon-cyan)" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+      
+      <!-- Biometric overlays badges -->
+      <div class="biometric-badge badge-right">
+        <div class="bio-icon volt">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+        <div class="bio-text">
+          <div class="bio-lbl">Heart Rate</div>
+          <div class="bio-val">142 BPM</div>
+        </div>
+      </div>
+      
+      <div class="biometric-badge badge-left">
+        <div class="bio-icon cyan">
+          <i class="fa-solid fa-fire"></i>
+        </div>
+        <div class="bio-text">
+          <div class="bio-lbl">Calories Burned</div>
+          <div class="bio-val">580 kCal</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       4. ABOUT SECTION
+       ========================================================================== -->
+  <section id="about">
+    <div class="section-header">
+      <div class="section-subtitle">Why We Are Unrivaled</div>
+      <h2 class="section-title">Engineered for Progress</h2>
+    </div>
+    
+    <div class="about-grid">
+      <!-- Card 1 -->
+      <div class="about-card">
+        <div class="card-icon-wrapper">
+          <i class="fa-solid fa-dumbbell"></i>
+        </div>
+        <h3 class="card-title">Elite Biomechanical Gear</h3>
+        <p class="card-desc">
+          High-end bespoke mechanical cages, electromechanical pulley systems, and custom dynamic load bars constructed to fit human movement curves perfectly.
+        </p>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="about-card cyan-glow">
+        <div class="card-icon-wrapper">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+        <h3 class="card-title">Bio-Tracking Systems</h3>
+        <p class="card-desc">
+          Continuous biometric telemetry integration. Every dumbbell, cage, and track is synced directly to mapping consoles compiling your physiological logs.
+        </p>
+      </div>
+      
+      <!-- Card 3 -->
+      <div class="about-card">
+        <div class="card-icon-wrapper">
+          <i class="fa-solid fa-user-ninja"></i>
+        </div>
+        <h3 class="card-title">Pro-Tier Coaching</h3>
+        <p class="card-desc">
+          Work alongside world-class athletic consultants, biomechanic advisors, and custom nutrition developers focused on building your ideal physique.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       5. INTERACTIVE FITNESS ZONE SIMULATORS
+       ========================================================================== -->
+  <section id="simulator">
+    <div class="section-header">
+      <div class="section-subtitle">Real-time telemetry</div>
+      <h2 class="section-title">Interactive Fitness Zone</h2>
+    </div>
+    
+    <div class="simulator-grid">
+      
+      <!-- Simulator 1: Bicep Curl -->
+      <div class="sim-card" id="sim-bicep-ctrls">
+        <div class="sim-card-header">
+          <h3 class="sim-title"><i class="fa-solid fa-dumbbell"></i> Strength Trainer</h3>
+          <span class="sim-status">ONLINE</span>
+        </div>
+        
+        <div class="sim-visual-chamber">
+          <!-- Forearm forearm SVG with dynamic curling and muscle swell -->
+          <svg class="muscle-arm-svg" viewBox="0 0 200 200">
+            <!-- Shoulder joint coordinate at 100, 40 -->
+            <!-- Elbow joint coordinate at 100, 100 -->
+            <!-- Hand / Wrist coordinate at 100, 160 (neutral straight down) -->
+            <!-- Upper Arm Bone -->
+            <line x1="100" y1="40" x2="100" y2="100" class="bone-path"/>
+            
+            <!-- Shoulder Marker -->
+            <circle cx="100" cy="40" r="5" fill="var(--neon-volt)"/>
+            
+            <!-- Swelling muscle biceps path (controlled by class in app.js) -->
+            <path d="M90 70 Q108 100 90 130" class="sim-muscle-path"/>
+            
+            <!-- Forearm skeletal chain group (pivots around 100, 100) -->
+            <g class="forearm-group">
+              <!-- Forearm Bone -->
+              <line x1="100" y1="100" x2="100" y2="160" class="bone-path" stroke="#fff"/>
+              <!-- Elbow Marker -->
+              <circle cx="100" cy="100" r="5" fill="var(--neon-cyan)"/>
+              
+              <!-- Forearm Plate load representation (Dumbbell) -->
+              <g transform="translate(100, 160)">
+                <!-- Handle -->
+                <line x1="-15" y1="0" x2="15" y2="0" stroke="#fff" stroke-width="4"/>
+                <!-- Plates Left -->
+                <rect x="-22" y="-12" width="7" height="24" rx="2" fill="var(--neon-pink)" opacity="0.9"/>
+                <!-- Plates Right -->
+                <rect x="15" y="-12" width="7" height="24" rx="2" fill="var(--neon-pink)" opacity="0.9"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        
+        <div class="sim-controls">
+          <div class="seg-button-grid">
+            <button class="btn-seg" data-load="10">10KG</button>
+            <button class="btn-seg active" data-load="25">25KG</button>
+            <button class="btn-seg" data-load="50">50KG</button>
+            <button class="btn-seg" data-load="90">90KG</button>
+          </div>
+          <button class="btn-lift" id="btn-lift-dumbbell">LIFT DUMBBELL</button>
+          
+          <div class="telemetry-row">
+            <div class="telemetry-item">
+              <div class="telemetry-val" id="reps-done-val">0</div>
+              <div class="telemetry-lbl">Reps Done</div>
+            </div>
+            <div class="telemetry-item">
+              <div class="telemetry-val" id="total-lifted-val">0 KG</div>
+              <div class="telemetry-lbl">Total Lifted</div>
+            </div>
+            <div class="telemetry-item">
+              <div class="telemetry-val" id="power-score-val">0</div>
+              <div class="telemetry-lbl">Power Score</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Simulator 2: Skeleton Bio-Treadmill -->
+      <div class="sim-card" id="sim-treadmill-ctrls">
+        <div class="sim-card-header">
+          <h3 class="sim-title"><i class="fa-solid fa-person-running"></i> Bio-Treadmill</h3>
+          <span class="sim-status">ONLINE</span>
+        </div>
+        
+        <div class="sim-visual-chamber">
+          <!-- Dynamic skeleton rig treadmill SVG -->
+          <svg class="treadmill-rig-svg" viewBox="0 0 200 200">
+            <!-- Dynamic flow speed lines -->
+            <line x1="180" y1="130" x2="30" y2="130" class="speed-line"/>
+            <line x1="190" y1="80" x2="10" y2="80" class="speed-line" style="animation-delay: 0.3s; opacity: 0.3;"/>
+            <line x1="160" y1="40" x2="20" y2="40" class="speed-line" style="animation-delay: 0.6s; opacity: 0.2;"/>
+            
+            <!-- Treadmill machine chassis frame -->
+            <path d="M 30 185 L 170 185 L 185 130 L 195 130" stroke="rgba(255,255,255,0.2)" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <!-- Moving Belt dashes -->
+            <line x1="30" y1="185" x2="170" y2="185" stroke="var(--neon-volt)" stroke-width="2" class="belt-path"/>
+            
+            <!-- ANATOMICALLY ARTICULATED RUNNING SKELETON G -->
+            <g class="sim-runner-g">
+              <!-- Torso Group containing spine, neck, head, arms -->
+              <g class="joint torso-group">
+                <!-- Neck -->
+                <line x1="100" y1="60" x2="100" y2="45" stroke="#fff" stroke-width="4.5" stroke-linecap="round" />
+                <!-- Head with glowing cyber visor face -->
+                <circle cx="100" cy="33" r="10" fill="none" stroke="var(--neon-volt)" stroke-width="3" />
+                <path d="M96 31 H106" stroke="var(--neon-cyan)" stroke-width="2" stroke-linecap="round"/>
+                <!-- Torso spine bone -->
+                <line x1="100" y1="60" x2="100" y2="110" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+                
+                <!-- LEFT ARM -->
+                <g class="joint left-shoulder">
+                  <!-- Left Upper Arm (Shoulder -> Elbow) -->
+                  <line x1="100" y1="60" x2="100" y2="85" stroke="#fff" stroke-width="3.5" stroke-linecap="round" />
+                  <g class="joint left-elbow">
+                    <!-- Left Forearm (Elbow -> Wrist) -->
+                    <line x1="100" y1="85" x2="100" y2="108" stroke="var(--neon-cyan)" stroke-width="3" stroke-linecap="round" />
+                    <circle cx="100" cy="108" r="2.5" fill="#fff" />
+                  </g>
+                </g>
+
+                <!-- RIGHT ARM -->
+                <g class="joint right-shoulder">
+                  <!-- Right Upper Arm (Shoulder -> Elbow) -->
+                  <line x1="100" y1="60" x2="100" y2="85" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity="0.6"/>
+                  <g class="joint right-elbow">
+                    <!-- Right Forearm (Elbow -> Wrist) -->
+                    <line x1="100" y1="85" x2="100" y2="108" stroke="var(--neon-cyan)" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+                    <circle cx="100" cy="108" r="2.5" fill="#fff" opacity="0.6"/>
+                  </g>
+                </g>
+              </g>
+
+              <!-- LEFT LEG -->
+              <g class="joint left-hip">
+                <!-- Left Thigh (Hip -> Knee) -->
+                <line x1="100" y1="110" x2="100" y2="145" stroke="#fff" stroke-width="4.5" stroke-linecap="round" />
+                <g class="joint left-knee">
+                  <!-- Left Calf (Knee -> Ankle) -->
+                  <line x1="100" y1="145" x2="100" y2="178" stroke="var(--neon-volt)" stroke-width="3.8" stroke-linecap="round" />
+                  <!-- Foot -->
+                  <line x1="100" y1="178" x2="114" y2="178" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- RIGHT LEG -->
+              <g class="joint right-hip">
+                <!-- Right Thigh (Hip -> Knee) -->
+                <line x1="100" y1="110" x2="100" y2="145" stroke="#fff" stroke-width="4.5" stroke-linecap="round" opacity="0.6"/>
+                <g class="joint right-knee">
+                  <!-- Right Calf (Knee -> Ankle) -->
+                  <line x1="100" y1="145" x2="100" y2="178" stroke="var(--neon-volt)" stroke-width="3.8" stroke-linecap="round" opacity="0.6"/>
+                  <!-- Foot -->
+                  <line x1="100" y1="178" x2="114" y2="178" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </div>
+        
+        <div class="sim-controls">
+          <div class="seg-button-grid" style="grid-template-columns: repeat(2, 1fr);">
+            <button class="btn-seg" data-pace="walk">WALK: 4 km/h</button>
+            <button class="btn-seg active" data-pace="jog">JOG: 8 km/h</button>
+            <button class="btn-seg" data-pace="run">RUN: 12 km/h</button>
+            <button class="btn-seg" data-pace="sprint">SPRINT!: 18 km/h</button>
+          </div>
+          
+          <div class="telemetry-row" style="margin-top: 25px;">
+            <div class="telemetry-item">
+              <div class="telemetry-val" id="cur-speed-val">8.0 KM/H</div>
+              <div class="telemetry-lbl">Current Speed</div>
+            </div>
+            <div class="telemetry-item">
+              <div class="telemetry-val" id="cur-calories-val">10.8</div>
+              <div class="telemetry-lbl">Calories/Min</div>
+            </div>
+            <div class="telemetry-item">
+              <div class="telemetry-val" id="cur-pace-val">AEROBIC JOG</div>
+              <div class="telemetry-lbl">Pace Level</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Simulator 3: Biometric Telemetry -->
+      <div class="sim-card" id="sim-telemetry-ctrls">
+        <div class="sim-card-header cyan-header">
+          <h3 class="sim-title"><i class="fa-solid fa-chart-line"></i> Biometric Hub</h3>
+          <span class="sim-status">ONLINE</span>
+        </div>
+        
+        <div class="sim-visual-chamber">
+          <!-- Real-time ECG scrolling SVG lines -->
+          <svg class="svg-ecg-simulator" viewBox="0 0 280 90">
+            <!-- ECG grid line background -->
+            <g class="ecg-grid-grid">
+              <line x1="0" y1="15" x2="280" y2="15"/>
+              <line x1="0" y1="30" x2="280" y2="30"/>
+              <line x1="0" y1="45" x2="280" y2="45"/>
+              <line x1="0" y1="60" x2="280" y2="60"/>
+              <line x1="0" y1="75" x2="280" y2="75"/>
+              <line x1="35" y1="0" x2="35" y2="90"/>
+              <line x1="70" y1="0" x2="70" y2="90"/>
+              <line x1="105" y1="0" x2="105" y2="90"/>
+              <line x1="140" y1="0" x2="140" y2="90"/>
+              <line x1="175" y1="0" x2="175" y2="90"/>
+              <line x1="210" y1="0" x2="210" y2="90"/>
+              <line x1="245" y1="0" x2="245" y2="90"/>
+            </g>
+            
+            <path d="M 0 45 L 280 45" class="ecg-line"/>
+          </svg>
+          
+          <!-- Pulsing center radial heart chamber -->
+          <div class="radial-heart-chamber">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+        </div>
+        
+        <div class="sim-controls">
+          <!-- Live stability message logger -->
+          <div class="feed-box">
+            <div class="feed-line">
+              <span class="feed-time">[13:15:35]</span>
+              <span class="feed-msg">SYSTEM STATE: STABLE MONITORING</span>
+            </div>
+            <div class="feed-line">
+              <span class="feed-time">[13:15:38]</span>
+              <span class="feed-msg">VITAL ECG SENSORS DETECTED</span>
+            </div>
+          </div>
+          
+          <div class="telemetry-row">
+            <div class="telemetry-item">
+              <div class="telemetry-val">98.6%</div>
+              <div class="telemetry-lbl">O2 Saturation</div>
+            </div>
+            <div class="telemetry-item">
+              <div class="telemetry-val">1.24</div>
+              <div class="telemetry-lbl">Resp Ratio</div>
+            </div>
+            <div class="telemetry-item">
+              <div class="telemetry-val">STABLE</div>
+              <div class="telemetry-lbl">System State</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       6. GYM FLOOR BLUEPRINT MAP
+       ========================================================================== -->
+  <section id="blueprint">
+    <div class="section-header">
+      <div class="section-subtitle">Explore the floor</div>
+      <h2 class="section-title">Digital Zone Blueprint</h2>
+    </div>
+    
+    <div class="blueprint-layout">
+      <div class="blueprint-map-container">
+        <!-- Interactive digital layout schematic SVG -->
+        <svg class="svg-gym-blueprint" viewBox="0 0 500 300">
+          <defs>
+            <pattern id="gridPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+            </pattern>
+          </defs>
+          
+          <rect width="100%" height="100%" fill="url(#gridPattern)"/>
+          
+          <!-- Outer border blueprint -->
+          <rect x="15" y="15" width="470" height="270" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
+          
+          <!-- Cardio Deck Zone (Top Left) -->
+          <rect x="30" y="30" width="200" height="110" class="blueprint-zone active" data-zone="cardio"/>
+          <text x="130" y="90" class="zone-label" text-anchor="middle">Cardio Deck</text>
+          
+          <!-- Strength Arena Zone (Top Right) -->
+          <rect x="250" y="30" width="220" height="130" class="blueprint-zone" data-zone="strength"/>
+          <text x="360" y="100" class="zone-label" text-anchor="middle">Strength Arena</text>
+          
+          <!-- Combat Cage Zone (Bottom Right Octagon) -->
+          <polygon points="300,225 340,195 390,195 430,225 430,265 390,295 340,295 300,265" class="blueprint-zone zone-cyan" data-zone="combat"/>
+          <text x="365" y="250" class="zone-label" text-anchor="middle">Combat Cage</text>
+          
+          <!-- Bio-Recovery Lab Zone (Bottom Left) -->
+          <rect x="30" y="160" width="200" height="110" class="blueprint-zone zone-cyan" data-zone="recovery"/>
+          <text x="130" y="220" class="zone-label" text-anchor="middle">Bio-Recovery Lab</text>
+        </svg>
+      </div>
+      
+      <!-- Specs descriptive Dashboard Panel linked to hovers -->
+      <div class="blueprint-specs-panel" id="blueprint-specs">
+        <div class="specs-header">
+          <div class="specs-subtitle">Active Zone Specifications</div>
+          <h3 class="specs-title">Cardio Deck</h3>
+        </div>
+        <p class="specs-desc">
+          Equipped with curved self-powered treadmills, specialized elliptical trainers, and interactive biometric display consoles compiling dynamic calorie outputs.
+        </p>
+        
+        <div class="specs-grid">
+          <div class="specs-item">
+            <div class="specs-item-lbl">Floor Capacity</div>
+            <div class="specs-item-val" id="spec-capacity">24 / 35</div>
+          </div>
+          <div class="specs-item">
+            <div class="specs-item-lbl">Zone Area Dims</div>
+            <div class="specs-item-val" id="spec-dimensions">18m x 12m</div>
+          </div>
+        </div>
+        
+        <div class="specs-list-box">
+          <h4 class="specs-list-title">Asset Deployment</h4>
+          <ul class="specs-assets-list">
+            <li class="specs-asset"><i class="fa-solid fa-microchip"></i> <span>14x Bio-Treadmills Pro</span></li>
+            <li class="specs-asset"><i class="fa-solid fa-microchip"></i> <span>8x Synced Air Bikes</span></li>
+            <li class="specs-asset"><i class="fa-solid fa-microchip"></i> <span>4x High-Flow Oxygen Chambers</span></li>
+            <li class="specs-asset"><i class="fa-solid fa-microchip"></i> <span>ECG Real-Time Screens</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       7. TRAINING MODULES SECTION
+       ========================================================================== -->
+  <section id="programs">
+    <div class="section-header">
+      <div class="section-subtitle">Premium tracks</div>
+      <h2 class="section-title">Engineered Training Modules</h2>
+    </div>
+    
+    <div class="programs-container">
+      <!-- Card 1 -->
+      <div class="program-card">
+        <div class="prog-img-box">
+          <img src="assets/hypertrophy_strength.png" alt="Hypertrophy and Strength" class="prog-img">
+          <div class="prog-overlay" style="background: linear-gradient(0deg, rgba(6,7,9,0.95) 0%, rgba(209, 254, 3, 0.15) 100%); opacity: 0.75;"></div>
+        </div>
+        <span class="prog-tag">BUILD</span>
+        <h3 class="prog-title">Hypertrophy & Strength</h3>
+        <p class="prog-desc">
+          Focus on heavy skeletal loaders, raw dynamic power outputs, and structured hypertrophy sequences engineered by certified consultants.
+        </p>
+        <a href="#pricing" class="prog-link">Book Module <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="program-card cyan-card">
+        <div class="prog-img-box">
+          <img src="assets/vo2_max.png" alt="VO2 Max and Cardio Conditioning" class="prog-img">
+          <div class="prog-overlay" style="background: linear-gradient(0deg, rgba(6,7,9,0.95) 0%, rgba(0, 240, 255, 0.15) 100%); opacity: 0.75;"></div>
+        </div>
+        <span class="prog-tag">CONDITION</span>
+        <h3 class="prog-title">High-Intensity VO2 Max</h3>
+        <p class="prog-desc">
+          Shatter metabolic plateaus with customized speed runs, high-flow air systems, and constant biometric logging monitors.
+        </p>
+        <a href="#pricing" class="prog-link">Book Module <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      
+      <!-- Card 3 -->
+      <div class="program-card">
+        <div class="prog-img-box">
+          <img src="assets/boxing_mma.png" alt="Aura Boxing and MMA" class="prog-img">
+          <div class="prog-overlay" style="background: linear-gradient(0deg, rgba(6,7,9,0.95) 0%, rgba(209, 254, 3, 0.15) 100%); opacity: 0.75;"></div>
+        </div>
+        <span class="prog-tag">STAMINA</span>
+        <h3 class="prog-title">Aura Boxing & MMA</h3>
+        <p class="prog-desc">
+          Enter the octagon. Develop tactical striking speed, footwork agility, core stabilization, and structural fighting coordination.
+        </p>
+        <a href="#pricing" class="prog-link">Book Module <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       8. MEMBERSHIP CALCULATOR SECTION
+       ========================================================================== -->
+  <section id="pricing">
+    <div class="section-header">
+      <div class="section-subtitle">Invest in Yourself</div>
+      <h2 class="section-title">Membership Configurator</h2>
+    </div>
+    
+    <div class="pricing-container">
+      <div class="calculator-left">
+        <!-- Input 1 -->
+        <div class="calc-group">
+          <div class="calc-lbl-row">
+            <span class="calc-label">Membership Duration</span>
+            <span class="calc-badge" id="duration-val-badge">6 Months</span>
+          </div>
+          <div class="slider-wrapper">
+            <input type="range" min="1" max="12" value="6" class="custom-range volt-range" id="range-duration">
+            <div class="tick-row">
+              <span class="tick-label" data-val="1">1m</span>
+              <span class="tick-label" data-val="3">3m</span>
+              <span class="tick-label" data-val="6">6m</span>
+              <span class="tick-label" data-val="12">12m</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Input 2 -->
+        <div class="calc-group">
+          <div class="calc-lbl-row">
+            <span class="calc-label">Weekly Personal Coaching</span>
+            <span class="calc-badge" id="coaching-val-badge">2 Sessions / Wk</span>
+          </div>
+          <div class="slider-wrapper">
+            <input type="range" min="0" max="4" value="2" class="custom-range" id="range-coaching">
+            <div class="tick-row">
+              <span class="tick-label" data-val="0">None</span>
+              <span class="tick-label" data-val="1">1/wk</span>
+              <span class="tick-label" data-val="2">2/wk</span>
+              <span class="tick-label" data-val="4">4/wk</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Toggle Input -->
+        <div class="toggle-wrapper">
+          <div class="toggle-info">
+            <span class="toggle-title">Custom Nutrition & Diet Plan</span>
+            <span class="toggle-subtitle">Pro-tier dynamic macro layouts (+ ₹2,500/mo)</span>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="nutrition-toggle" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      
+      <div class="pricing-output-card">
+        <div class="output-header">
+          <span class="output-subtitle">CONFIGURED PLAN RATE</span>
+          <div class="output-rate" id="rate-val-text">₹9,499<span class="rate-mo">/ month</span></div>
+        </div>
+        
+        <ul class="output-perks-list">
+          <li class="perk-item active" id="perk-preloader">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Preloader Calibrated Profiling</span>
+          </li>
+          <li class="perk-item active" id="perk-floor">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Full Unlimited Floor Pass & Zone Entry</span>
+          </li>
+          <li class="perk-item active" id="perk-locker">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Advanced Dynamic Locker Deployment</span>
+          </li>
+          <li class="perk-item" id="perk-coaching">
+            <i class="fa-solid fa-circle-xmark"></i>
+            <span>1-on-1 Personal Trainer Included</span>
+          </li>
+          <li class="perk-item" id="perk-nutrition">
+            <i class="fa-solid fa-circle-xmark"></i>
+            <span>Custom Diet & Meal Planning Included</span>
+          </li>
+        </ul>
+        
+        <button class="btn-pricing-cta">INITIATE MEMBERSHIP</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       9. CONTACT & TOUR PASS REQUEST SECTION
+       ========================================================================== -->
+  <section id="contact">
+    <div class="contact-layout">
+      <div class="contact-info">
+        <h2 class="contact-title syncopate glow-volt">IGNITE YOUR EXPERIENCE</h2>
+        <p class="contact-hook">
+          Configure a session pass today. Experience the high-end biomechanical cages and vital telemetry grids yourself. Your Metropolis tour pass is waiting.
+        </p>
+        
+        <div class="contact-details-grid">
+          <div class="contact-detail-item">
+            <div class="contact-icon-box">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <div class="contact-lbl">Corporate Location</div>
+              <div class="contact-val">808 Velocity Boulevard, Cyber District, Metropolis</div>
+            </div>
+          </div>
+          
+          <div class="contact-detail-item">
+            <div class="contact-icon-box">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div>
+              <div class="contact-lbl">Operating Hours</div>
+              <div class="hours-grid">
+                <span class="hours-day">Mon - Fri:</span>
+                <span class="hours-time">05:00 - 24:00</span>
+                <span class="hours-day">Sat - Sun:</span>
+                <span class="hours-time">07:00 - 22:00</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="contact-detail-item">
+            <div class="contact-icon-box">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <div class="contact-lbl">Direct Support Channel</div>
+              <div class="contact-val">performance@aurafitness.com</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Contact Validation Form -->
+      <div class="contact-form-box">
+        <h3 class="form-title">Request Performance Tour Pass</h3>
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" class="form-input" placeholder="e.g. John Doe" required>
+              <span class="error-text">Please enter a valid full name.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="contact-phone">Phone Number</label>
+              <input type="tel" id="contact-phone" class="form-input" placeholder="e.g. +91 98765 43210" required>
+              <span class="error-text">Please enter a valid numeric phone number.</span>
+            </div>
+            
+            <div class="form-group form-fullwidth">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" class="form-input" placeholder="e.g. name@domain.com" required>
+              <span class="error-text">Please enter a valid email address.</span>
+            </div>
+            
+            <div class="form-group form-fullwidth">
+              <label for="contact-goal">Detailed Fitness Goals</label>
+              <textarea id="contact-goal" class="form-input" placeholder="Explain your target physical transformation goals..." required></textarea>
+              <span class="error-text">Please provide at least a brief detail of your goals (min 5 chars).</span>
+            </div>
+          </div>
+          
+          <button type="submit" class="btn-form-submit">REQUEST TOUR PASS</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       10. FOOTER COMPONENT
+       ========================================================================== -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo" style="margin-bottom: 20px;">
+          <span class="logo-accent">AURA</span>FITNESS
+        </a>
+        <p class="footer-desc">
+          Unrivaled dark-theme cyberpunk gym playgrounds. Blending skeletal mechanics, vital analytics, and local Indian Rupee pricing frameworks.
+        </p>
+        
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links-matrix">
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-ul">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#simulator">Fitness Zone</a></li>
+            <li><a href="#programs">Programs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Legal Portal</h4>
+          <ul class="footer-ul">
+            <li><a href="#">Privacy Agreement</a></li>
+            <li><a href="#">Medical Liability Waiver</a></li>
+            <li><a href="#">Locker Protocol Terms</a></li>
+            <li><a href="#contact">Support Desk</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-newsletter">
+        <h4 class="footer-col-title">Telemetry Dispatch</h4>
+        <p style="font-size: 0.82rem; color: var(--text-gray); line-height: 1.4;">
+          Subscribe to our performance grids and receive local event lists.
+        </p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to performance dispatcher.'); this.reset();">
+          <input type="email" placeholder="Enter cyber mail..." class="newsletter-input" required>
+          <button type="submit" class="btn-newsletter" aria-label="Subscribe">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      &copy; 2026 AURA Fitness Inc. All rights reserved. Created in partnership with Antigravity AI.
+    </div>
+  </footer>
+
+
+  <!-- ==========================================================================
+       11. MULTIPHASE RESERVATION MODAL
+       ========================================================================== -->
+  <div id="booking-modal">
+    <div class="modal-content-wrapper">
+      <button class="modal-close-btn" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <!-- PHASE 1: The Form Setup -->
+      <div class="modal-phase active" id="phase-form">
+        <div class="modal-header">
+          <div class="modal-subtitle">Elite Scheduling</div>
+          <h3 class="modal-title">Book Synced Training Session</h3>
+        </div>
+        
+        <form id="modal-booking-form">
+          <div class="modal-form-grid">
+            <div class="form-group modal-fullwidth">
+              <label for="modal-specialist">Select Specialist Coach</label>
+              <select id="modal-specialist" class="modal-input" style="background-color: var(--dark-bg); color: #fff;">
+                <option value="">-- Choose Elite Consultant --</option>
+                <option value="Alex Mercer">Alex Mercer - Biomechanical Specialist</option>
+                <option value="Sarah Connor">Sarah Connor - Combat Stamina Trainer</option>
+                <option value="Marcus Aurelius">Marcus Aurelius - Power Lifting Coach</option>
+                <option value="Elena Rostova">Elena Rostova - High-Intensity VO2 Consultant</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="modal-date">Calendar Date</label>
+              <input type="date" id="modal-date" class="modal-input" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="modal-time">Daily Time Block</label>
+              <select id="modal-time" class="modal-input" style="background-color: var(--dark-bg); color: #fff;">
+                <option value="">-- Choose Slot --</option>
+                <option value="06:00 - 07:30">06:00 - 07:30 (Dawn Surge)</option>
+                <option value="09:00 - 10:30">09:00 - 10:30 (Mid Morning)</option>
+                <option value="16:00 - 17:30">16:00 - 17:30 (Power Phase)</option>
+                <option value="19:00 - 20:30">19:00 - 20:30 (Midnight Ignite)</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="liability-checkbox-wrapper">
+            <input type="checkbox" id="modal-waiver" required>
+            <label class="liability-lbl" for="modal-waiver">
+              I acknowledge the high-intensity biomechanical threshold limits of the AURA systems and accept full terms of the <span>Medical Liability Waiver</span>.
+            </label>
+          </div>
+          
+          <button type="submit" class="btn-pricing-cta" style="width: 100%;">CONFIRM ALLOCATION</button>
+        </form>
+      </div>
+      
+      <!-- PHASE 2: Dynamic System Loading -->
+      <div class="modal-phase" id="phase-loading">
+        <div class="modal-loading-chamber">
+          <!-- Weight-Lifting Dynamic SVG Spinner -->
+          <svg class="sync-svg-loader" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40" stroke="rgba(0, 240, 255, 0.1)" stroke-width="6" fill="none"/>
+            <circle cx="50" cy="50" r="40" stroke="var(--neon-cyan)" stroke-width="6" fill="none" class="sync-circle-dash" stroke-linecap="round"/>
+            
+            <!-- Dumbbell bar inside loader -->
+            <path d="M35 50 H65" stroke="var(--neon-volt)" stroke-width="4" stroke-linecap="round"/>
+            <rect x="29" y="38" width="6" height="24" rx="2" fill="#fff"/>
+            <rect x="65" y="38" width="6" height="24" rx="2" fill="#fff"/>
+          </svg>
+          <div class="modal-sync-title">SYNCING VITAL PROFILE</div>
+          <div class="modal-sync-progress" id="load-percentage-text">SYNC PROGRESS: 0%</div>
+        </div>
+      </div>
+      
+      <!-- PHASE 3: Success Confirmation logs -->
+      <div class="modal-phase" id="phase-success">
+        <div class="modal-success-chamber">
+          <div class="success-icon-box">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <h3 class="success-title">Allocation Verified</h3>
+          <p class="success-desc">
+            Your high-performance session has been verified. Biometric profile profile synced. Live reservation logs printed below:
+          </p>
+          
+          <div class="success-logs-box">
+            <div class="success-log-row">
+              <span>SYSTEM EVENT:</span>
+              <span class="success-log-val success-log-cyan">PROFILE_ALLOCATION_SUCCESS</span>
+            </div>
+            <div class="success-log-row">
+              <span>ASSIGNED SPECIALIST:</span>
+              <span class="success-log-val" id="log-specialist">Sarah Connor</span>
+            </div>
+            <div class="success-log-row">
+              <span>CONFIGURED TIME:</span>
+              <span class="success-log-val" id="log-slot">2026-05-25 @ 16:00 - 17:30</span>
+            </div>
+            <div class="success-log-row">
+              <span>LOCKER ALLOCATED:</span>
+              <span class="success-log-val success-log-cyan" id="log-locker">LOCKER-A48</span>
+            </div>
+            <div class="success-log-row">
+              <span>ENCRYPTION HANDSHAKE:</span>
+              <span class="success-log-val" style="color: var(--neon-volt);">PASSED (SECURE)</span>
+            </div>
+          </div>
+          
+          <button class="btn-pricing-cta" id="btn-return-floor" style="width: 100%;">RETURN TO FLOOR</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+  <!-- Application Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
